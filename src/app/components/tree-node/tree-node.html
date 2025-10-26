@@ -1,0 +1,6 @@
+<ul *ngIf="hasChildren()">
+      <li *ngFor="let child of getChildren()">
+        {{ child }}
+        <app-tree-node [node]="child" [tree]="tree"></app-tree-node>
+      </li>
+</ul>
